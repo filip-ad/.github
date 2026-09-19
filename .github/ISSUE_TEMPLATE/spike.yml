@@ -1,0 +1,66 @@
+name: Spike / research
+description: A question to answer before deciding.
+labels:
+- type:spike
+body:
+- type: textarea
+  id: summary
+  attributes:
+    label: Summary
+    description: Four short facts. Write "Unknown" when the cause is not known.
+    value: |-
+      **Problem or goal:**
+      **Cause or current gap:** Unknown
+      **Decision or next action:**
+      **Current status:** New
+  validations:
+    required: true
+- type: textarea
+  id: details
+  attributes:
+    label: Details
+    description: Only facts that help someone act on this.
+    value: |-
+      - Question:
+      - Decision it unblocks:
+      - Sources:
+      - Time box:
+  validations:
+    required: true
+- type: textarea
+  id: scope
+  attributes:
+    label: Scope
+    description: What changes, and what must not change.
+    value: |-
+      - In:
+      - Out (non-goals):
+- type: textarea
+  id: acceptance
+  attributes:
+    label: Acceptance criteria
+    description: Checkboxes that show when it is done.
+    value: '- [ ] The question has an answer with evidence, and the next action is stated.'
+  validations:
+    required: true
+- type: textarea
+  id: dependencies
+  attributes:
+    label: Dependencies
+    description: Also link them natively (sub-issue, blocked-by).
+    value: |-
+      - Parent: none
+      - Blocked by: none
+      - Blocks: none
+- type: textarea
+  id: planning_card
+  attributes:
+    label: Planning card
+    description: Agents keep this current.
+    value: |-
+      - outcome:
+      - value:
+      - state:
+      - size: xs | s | m | l | xl
+      - confidence: low | med | high
+      - external-blocker: none

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: How to write an issue
+    url: https://github.com/filip-ad/agent-workflow/blob/main/docs/tracker-setup.md
+    about: The issue format and labels used in every repository.
