@@ -16,6 +16,11 @@ body:
   validations:
     required: true
 - type: textarea
+  id: intent
+  attributes:
+    label: Operator's intent
+    description: The operator's intent in one sentence, with the operator's own words quoted beside it and where they were said.
+- type: textarea
   id: details
   attributes:
     label: Details
