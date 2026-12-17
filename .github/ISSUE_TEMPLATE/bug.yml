@@ -29,6 +29,8 @@ body:
       - Expected:
       - Actual:
       - Reproduce (steps, input, version):
+      - Root cause (proved, or unproved and what is left to check):
+      - Damage (where else, for whom, how much):
       - Evidence (logs or data, redacted):
   validations:
     required: true
